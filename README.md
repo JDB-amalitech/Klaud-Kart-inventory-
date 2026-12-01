@@ -42,8 +42,6 @@ docker exec kloudkart-db psql -U kloudkart -d kloudkart -f /cleaning/clean_all.s
 docker exec kloudkart-db psql -U kloudkart -d kloudkart -f /schema/upgrade.sql
 docker exec kloudkart-db psql -U kloudkart -d kloudkart -f /solution/solution_all.sql
 
-$env:DATABASE_URL = "postgresql://kloudkart:kloudkart@localhost:5432/kloudkart"
-python M03_Resources/race_test.py
 ```
 
 ## Using it

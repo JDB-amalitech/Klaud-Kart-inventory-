@@ -7,11 +7,11 @@ services:
     # 400 concurrent buyers in race_test.py need 400 connections; the default of 100 refuses most of them.
     command: ["postgres", "-c", "max_connections=500"]
     environment:
-      POSTGRES_USER: ${POSTGRES_USER:-kloudkart}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-kloudkart}
-      POSTGRES_DB: ${POSTGRES_DB:-kloudkart}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
     ports:
-      - "${POSTGRES_PORT:-5432}:5432"
+      - "${DB_PORT}:5432"
     # load.sql uses relative \copy paths (data/*.csv), so psql must run from here.
     working_dir: /kloudkart
     volumes:
