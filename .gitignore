@@ -2,5 +2,5 @@
 __pycache__/
 *.pyc
 .vscode/
-.env.example
-.docker-compose.yml
+.env
+docker-compose.yml
